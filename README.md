@@ -64,7 +64,7 @@ BanacoDigital_2026/
 El control de versiones se realiza con Git.
 Ejemplo de flujo de trabajo:
 
-bash
+```bash
 git checkout -b dev/data_cleaning
 git add .
 git commit -m "Limpieza de datos bancarios"
@@ -72,7 +72,7 @@ git merge dev/data_cleaning
 git remote add origin url
 git remote -v
 git push origin main
-
+```
 ## 👨‍🏫 Autor
 
 Proyecto desarrollado aplicando conceptos de Big Data, Python y bases de datos NoSQL.
